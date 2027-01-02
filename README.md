@@ -1,5 +1,6 @@
 ##
-<img width="640" height="400" alt="screen" src="https://github.com/user-attachments/assets/0a5c3777-37d6-4ddc-8f28-33a14f72d03d" />
+<img width="889" height="505" alt="vokoscreenNG-2027-01-02_09-04-18 511" src="https://github.com/user-attachments/assets/68cdfc88-abd6-4edf-a43d-0b6f5b496978" />
+
 
 
 # Lupita
